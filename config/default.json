@@ -1,0 +1,45 @@
+{
+  "system_junk": {
+    "enabled": true,
+    "whitelist": [
+      "~/.ssh/",
+      "~/.gnupg/",
+      "~/.config/",
+      "~/.local/share/Steam/steamapps/common/"
+    ],
+    "max_log_age_days": 30,
+    "keep_last_kernels": 2
+  },
+  "browser_cache": {
+    "enabled": true,
+    "respect_privacy": true,
+    "clear_cookies": false,
+    "clear_history": false,
+    "clear_passwords": false
+  },
+  "gaming_junk": {
+    "enabled": true,
+    "keep_shader_cache": false,
+    "keep_download_cache": false
+  },
+  "duplicates": {
+    "enabled": false,
+    "min_size": 1048576,
+    "hash_algo": "sha256",
+    "max_workers": 4,
+    "paths": ["/mnt/DATA", "/home/bratan"]
+  },
+  "large_files": {
+    "enabled": true,
+    "min_size": 104857600,
+    "top_n": 50,
+    "paths": ["/mnt/DATA", "/home/bratan"]
+  },
+  "global": {
+    "dry_run_default": true,
+    "create_backups": true,
+    "backup_retention_days": 30,
+    "parallel_scans": true,
+    "language": "de"
+  }
+}
